@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440, user-scalable=yes" />
+  <meta name="description"
+    content="건설기계임대 및 토목·철거 전문 기업 범진건설중기 - 40년 경력의 노하우와 기술력, 미니 전 기종 · 02 · 06 · 08 · 10 · 덤프 운용 및 배차, 회전링크 · 특수 어태치먼트 완비." />
+  <title>범진건설중기 | 건설기계임대 · 전 기종 운용 및 배차 · 토공사 · 보강토 · 조경 · 철거</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=20261204" />
+</head>
+
+<body>
+  <!-- ================= Header ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#hero" class="brand-logo" data-company="name">범진건설중기</a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#about" class="nav-link">회사소개</a>
+        <a href="#equipment" class="nav-link">건설기계임대업</a>
+        <a href="#works" class="nav-link">작업분야</a>
+        <a href="#gallery" class="nav-link">갤러리</a>
+        <a href="#support" class="nav-link">고객지원</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="전체 메뉴 열기" aria-expanded="false"
+        aria-controls="mobileDrawer">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= Slide-out Navigation Drawer ================= -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="mobileDrawer" aria-label="전체 메뉴" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="drawer-brand" data-company="name">범진건설중기</span>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="메뉴 닫기">&times;</button>
+    </div>
+    <ul class="drawer-menu">
+      <li><a href="#about" class="drawer-link">회사소개 · 인사말</a></li>
+      <li><a href="#equipment" class="drawer-link">건설기계임대업 · 장비 운용/배차</a></li>
+      <li><a href="#works" class="drawer-link">작업분야 안내</a></li>
+      <li><a href="#gallery" class="drawer-link">현장 갤러리</a></li>
+      <li><a href="#support" class="drawer-link">고객지원 · 문의</a></li>
+    </ul>
+    <div class="drawer-contact">
+      <p class="drawer-contact-title">전 기종 신속 배차 · 시공 상담문의</p>
+      <p class="drawer-manager" data-company="manager">박범진</p>
+      <div class="drawer-phones">
+        <a href="tel:01054132459" class="drawer-phone" data-company-tel-primary-link
+          data-company="telPrimary">010-5413-2459</a>
+        <a href="tel:01049962459" class="drawer-phone" data-company-tel-secondary-link
+          data-company="telSecondary">010-4996-2459</a>
+      </div>
+      <p class="drawer-address">현장 사무실 : <span data-company="siteAddress">경기도 포천시 군내면 유교로 128</span></p>
+      <p class="drawer-contact-sub">미니 · 소형 · 중형 · 대형굴착기 · 덤프 운용 및 배차</p>
+      <p class="drawer-contact-sub">토공사 · 보강토 · 조경 · 관로 · 철거</p>
+      <p class="drawer-contact-hours">운영시간 : <span data-company="hours">24시간</span></p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- ================= Hero Slider Section (분야별 실제 현장 대표 사진 6컷 자동 전환) ================= -->
+    <section class="hero-section" id="hero" aria-label="메인 비주얼">
+      <div class="hero-slides" id="heroSlides">
+        <!-- Slide 1: 토공사 -->
+        <div class="hero-slide is-active" data-slide="0">
+          <img src="images/site/earthwork-1.jpg" alt="범진건설중기 토공사 실제 부지정지 및 다짐 현장" />
+        </div>
+        <!-- Slide 2: 관로작업 -->
+        <div class="hero-slide" data-slide="1">
+          <img src="images/site/extra-02.jpg" alt="범진건설중기 대구경 배수 관로 매설 실제 현장" />
+        </div>
+        <!-- Slide 3: 토목공사 -->
+        <div class="hero-slide" data-slide="2">
+          <img src="images/site/civil-1.jpg" alt="범진건설중기 토목공사 실제 현장" />
+        </div>
+        <!-- Slide 4: 보강토공사 -->
+        <div class="hero-slide" data-slide="3">
+          <img src="images/site/retaining-2.jpg" class="img-pos-mid" alt="범진건설중기 장거리 곡선 보강토 시공 및 U형 측구 마감 현장" />
+        </div>
+        <!-- Slide 5: 조경공사 -->
+        <div class="hero-slide" data-slide="4">
+          <img src="images/site/landscaping-1.jpg" alt="범진건설중기 조경석 쌓기 및 수목식재 실제 조경 현장" />
+        </div>
+        <!-- Slide 6: 철거공사 -->
+        <div class="hero-slide" data-slide="5">
+          <img src="images/site/demolition-1.jpg" alt="범진건설중기 콘크리트 박스 노출 및 파쇄 철거 현장" />
+        </div>
+      </div>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-headline" id="heroHeadline">
+          건설기계임대 · 토목시공 전문 기업 범진건설중기<br />
+          40년 경력의 노하우와 기술력으로 정밀하고 안전하게 시공합니다.
+        </h1>
+      </div>
+    </section>
+
+    <!-- ================= About & Greeting + 3-Card Section (Image 2) ================= -->
+    <section class="about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="about-title" id="aboutTitle">About</h2>
+          <p class="about-subtitle">
+            안녕하십니까. 건설기계임대 및 토목·조경·철거 전문 기업 <strong><span data-company="name">범진건설중기</span></strong>입니다.<br />
+            <strong>40년 경력의 경험에서 나오는 노하우와 숙련된 기술들</strong>을 바탕으로, <strong>회전링크와 다양한 어태치먼트들</strong>을 적재적소에 활용하여<br />
+            토공사, 보강토, 조경, 관로작업, 철거 등 모든 현장 공정을 안전하고 정밀·신속하게 시공합니다.
+          </p>
+        </div>
+
+        <!-- 3-Column Overlap Cards (실제 장비 운용 및 시공 현장 사진 적용) -->
+        <div class="about-grid">
+          <!-- Card 1: 회사소개 -->
+          <article class="about-card about-card--blue" id="card-company">
+            <div class="about-card-media">
+              <img src="images/site/civil-2.jpg" class="img-pos-right" alt="범진건설중기 실제 장비 및 현장" loading="lazy" />
+            </div>
+            <div class="about-card-box">
+              <h3 class="about-card-title">회사소개</h3>
+              <p class="about-card-desc">
+                40년 경력의 축적된 노하우와 숙련된 기술력,<br />
+                체계적인 현장 관리로 최상의 품질을 실현합니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: 건설기계임대업 -->
+          <article class="about-card about-card--teal" id="card-rental">
+            <div class="about-card-media">
+              <img src="images/site/landscaping-2.jpg" alt="회전링크 및 집게 어태치먼트로 조경석을 운반하는 굴착기" loading="lazy" />
+            </div>
+            <div class="about-card-box">
+              <h3 class="about-card-title">건설기계임대업</h3>
+              <p class="about-card-desc">
+                미니 · 소형 · 중형 · 대형굴착기 · 덤프 운용 및 배차,<br />
+                회전링크와 다양한 어태치먼트로 신속 대응합니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3: 전문 시공분야 -->
+          <article class="about-card about-card--royal" id="card-construction">
+            <div class="about-card-media">
+              <img src="images/site/extra-01.jpg" alt="우수 관로 매설 및 토목 시공 실제 현장" loading="lazy" />
+            </div>
+            <div class="about-card-box">
+              <h3 class="about-card-title">전문 시공분야</h3>
+              <p class="about-card-desc">
+                토공사, 보강토, 조경, 관로작업, 철거 등<br />
+                대규모 단지부터 정밀 공정까지 완벽히 시공합니다.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Equipment Operation & Dispatch Section ================= -->
+    <section class="equipment-section" id="equipment" aria-labelledby="equipmentTitle">
+      <div class="container">
+        <div class="equipment-header">
+          <div>
+            <span class="equipment-eyebrow">EQUIPMENT &amp; DISPATCH SYSTEM</span>
+            <h2 class="equipment-title" id="equipmentTitle">주요 운용 및 배차 장비</h2>
+          </div>
+          <p class="equipment-lead">
+            협소한 도심·실내 현장부터 대규모 단지 조성 및 철거 현장까지,<br />
+            전 규격 건설기계의 체계적인 <strong>운용 및 24시간 신속 배차</strong> 시스템을 가동합니다.
+          </p>
+        </div>
+
+        <div class="equipment-grid">
+          <div class="equipment-card">
+            <div class="equipment-photo">
+              <img src="images/equipment/mini.jpg" alt="미니굴착기 017 020 035" loading="lazy" />
+            </div>
+            <h3 class="equipment-card-title">미니굴착기</h3>
+            <p class="equipment-card-desc">
+              협소 구간, 건물 내부 해체, 정밀 배관 및 조경 식재 작업에 최적화된 <strong>미니 전 기종 운용 및 배차</strong>
+            </p>
+          </div>
+
+          <div class="equipment-card">
+            <div class="equipment-photo">
+              <img src="images/equipment/small.png" alt="소형굴착기 02lc 3W" loading="lazy" />
+            </div>
+            <h3 class="equipment-card-title">소형굴착기</h3>
+            <p class="equipment-card-desc">
+              주택 부지조성, 관로 매설, 상·하수도 및 조경석 작업에 투입되는 <strong>02lc · 3W 운용 및 배차</strong>
+            </p>
+          </div>
+
+          <div class="equipment-card">
+            <div class="equipment-photo">
+              <img src="images/equipment/medium.png" alt="중형굴착기 6W 06lc" loading="lazy" />
+            </div>
+            <h3 class="equipment-card-title">중형굴착기</h3>
+            <p class="equipment-card-desc">
+              토공사, 보강토 옹벽, 도로·단지 조성 등 주력 현장에 신속 투입되는 <strong>6W · 06lc 운용 및 배차</strong>
+            </p>
+          </div>
+
+          <div class="equipment-card">
+            <div class="equipment-photo">
+              <img src="images/equipment/large.png" alt="대형굴착기 8W 08lc 10lc" loading="lazy" />
+            </div>
+            <h3 class="equipment-card-title">대형굴착기</h3>
+            <p class="equipment-card-desc">
+              대규모 농지·공장 부지조성 및 대형 구조물 철거에 투입되는 <strong>8W · 08lc · 10lc 운용 및 배차</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Work Categories Section (분야별 실제 사진 + 상세 안내) ================= -->
+    <section class="works-section" id="works" aria-labelledby="worksTitle">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="works-title" id="worksTitle">주요 작업분야 안내</h2>
+          <p class="works-subtitle">
+            회전링크와 맞춤 어태치먼트를 활용하여 토공사부터 조경·보강토·철거까지 한 번에 깔끔하게 시공합니다.
+          </p>
+        </div>
+
+        <div class="works-grid">
+          <!-- 1. 토공사 -->
+          <article class="work-card" data-gallery-jump="earthwork">
+            <div class="work-photo">
+              <img src="images/site/earthwork-3.jpg" alt="레벨기를 활용한 정밀 토공사 및 터파기 현장" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3 class="work-card-title">토공사</h3>
+              <p class="work-card-desc">
+                전원주택·공장·창고 부지조성, 기초 터파기, 절토 및 성토, 마당 평탄화는 물론 상·하수도 및 우수 <strong>관로작업</strong>까지 기초 토목 공정을 정확하고 튼튼하게
+                시공합니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. 조경공사 -->
+          <article class="work-card" data-gallery-jump="landscaping">
+            <div class="work-photo">
+              <img src="images/site/landscaping-3.jpg" alt="자연석 조경석 쌓기 실제 시공 현장" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3 class="work-card-title">조경공사</h3>
+              <p class="work-card-desc">
+                크고 작은 <strong>나무 심기(수목 식재·이식)</strong>와 자연스러운 <strong>조경석 쌓기</strong>, 정원 지형 성형 등 회전링크의 섬세한 각도 조절로 손상 없이
+                완성도 높은 조경을 연출합니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. 보강토공사 -->
+          <article class="work-card" data-gallery-jump="retaining">
+            <div class="work-photo">
+              <img src="images/site/retaining-3.jpg" class="img-pos-lower" alt="콘크리트 보강토 블록 쌓기 및 롤러 다짐 실제 현장"
+                loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3 class="work-card-title">보강토공사</h3>
+              <p class="work-card-desc">
+                경사지나 단차가 있는 부지에 <strong>콘크리트 보강토 블록을 견고하게 쌓는 옹벽 공사</strong>로, 지반 다짐과 그리드 보강을 철저히 지켜 무너짐 없이 반듯하고 안전하게
+                시공합니다.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. 철거공사 -->
+          <article class="work-card" data-gallery-jump="demolition">
+            <div class="work-photo">
+              <img src="images/site/demolition-3.jpg" alt="굴삭기 집게를 이용한 노후 건물 철거 및 폐기물 정리 현장" loading="lazy" />
+            </div>
+            <div class="work-body">
+              <h3 class="work-card-title">철거공사</h3>
+              <p class="work-card-desc">
+                공장·창고·노후 주택·축사·콘크리트 구조물 등 <strong>안전 해체부터 폐기물 분류·상차 및 깔끔한 바닥 정리</strong>까지 전용 어태치먼트(회전식 크러셔·브레이커·집게)로
+                신속하게 마무리합니다.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Gallery Section (분야별 필터 + 실제 현장 사진 15장 전체 수록) ================= -->
+    <section class="gallery-section" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container gallery-layout">
+        <div class="gallery-intro">
+          <h2 class="gallery-title" id="galleryTitle">갤러리</h2>
+          <p class="gallery-desc">
+            <span data-company="name">범진건설중기</span>가 직접 시공한<br />
+            분야별 실제 작업 현장 모습입니다.<br />
+            사진을 클릭하시면 크게 보실 수 있습니다.
+          </p>
+
+          <div class="gallery-nav">
+            <button type="button" class="gallery-nav-btn" id="galleryPrev" aria-label="이전 현장 사진">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <button type="button" class="gallery-nav-btn" id="galleryNext" aria-label="다음 현장 사진">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+            <span class="gallery-page-indicator" id="galleryIndicator">01 / 40</span>
+          </div>
+        </div>
+
+        <div class="gallery-slider-wrap">
+          <div class="gallery-track" id="galleryTrack">
+            <!-- Populated dynamically from GALLERY_DATA in js/main.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Partners Section ================= -->
+    <section class="partners-section" id="partners" aria-labelledby="partnersTitle">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="partners-eyebrow">PARTNERS</span>
+          <h2 class="partners-title" id="partnersTitle">협력사</h2>
+          <p class="partners-subtitle">범진건설중기와 함께 최상의 시공 품질을 만들어가는 파트너입니다.</p>
+        </div>
+        <div class="partners-grid">
+          <article class="partner-card">
+            <div class="partner-photo">
+              <img src="images/partners/partner-2.jpg" alt="(주)덕일종합건설 - 건축공사업" loading="lazy" />
+            </div>
+            <div class="partner-info">
+              <h3 class="partner-name">(주)덕일종합건설</h3>
+              <p class="partner-desc">
+                건축공사와 토목공사를 주로 맡아왔습니다. 2018년에 설립되었으며 포천시 관내의 여러 공동/단독주택 신축, 상업용 건축물 증축/개축/리모델링 등 시공 및 완공사례가 많으며, 단단하게
+                다져진 기반을 중심으로 더욱 안전하고 깨끗한 건축 및 토목공사를 추구하고 있습니다.
+              </p>
+              <p class="partner-tel">TEL : <a href="tel:01044978300">010-4497-8300</a> / <a
+                  href="tel:0315424988">031-542-4988</a></p>
+            </div>
+          </article>
+          <article class="partner-card partner-card--clickable" data-partner-image="images/partners/sunghan-detail.jpg"
+            data-partner-title="(주)성한개발 상세 안내" tabindex="0" role="button" aria-label="(주)성한개발 상세 안내 이미지 보기">
+            <div class="partner-photo">
+              <img src="images/partners/partner-1.jpg" alt="(주)성한개발 - 구조물해체 · 폐기물처리 전문업체" loading="lazy" />
+            </div>
+            <div class="partner-info">
+              <h3 class="partner-name">(주)성한개발</h3>
+              <p class="partner-desc">
+                산업 폐기물 처리와 해체공사를 한 번에 해결하고 보다 합리적인 가격으로 깔끔한 마무리를 책임지는 성한개발입니다. 2011년부터 현재까지 수없이 많은 현장들을 맡으면서 쌓여온 노하우를
+                바탕으로 깨끗한 지구를 미래 후손들에게 물려주기 위하여 끊임없이 노력하고 있습니다.
+              </p>
+              <p class="partner-tel">TEL : <a href="tel:0315447982">031-544-7982</a> / <a
+                  href="tel:01091424982">010-9142-4982</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Customer Support 2-Column Strip ================= -->
+    <section class="support-section" id="support" aria-label="고객지원">
+      <div class="container support-grid">
+        <!-- Column 1: 사용문의 -->
+        <div class="support-col">
+          <div class="support-top">
+            <h2 class="support-title">사용문의</h2>
+            <p class="support-desc">
+              작업 일정·견적 등 궁금하신 내용을<br />
+              남겨주시면 성실히 답변 드리겠습니다.
+            </p>
+          </div>
+          <div class="support-bottom">
+            <span class="support-status">업데이트 예정</span>
+            <div class="support-illustration" aria-hidden="true">
+              <svg width="78" height="72" viewBox="0 0 84 78" fill="none" stroke="#85a6d4" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 14H66C69.3 14 72 16.7 72 20V30" />
+                <path d="M54 56H32L18 68V56H14C10.7 56 8 53.3 8 50V20C8 16.7 10.7 14 14 14" />
+                <line x1="22" y1="27" x2="48" y2="27" />
+                <line x1="22" y1="36" x2="42" y2="36" />
+                <line x1="22" y1="45" x2="36" y2="45" />
+                <path d="M46 53L67 32L75 40L54 61L43 64L46 53Z" fill="#ffffff" />
+                <line x1="62.5" y1="36.5" x2="70.5" y2="44.5" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: 고객센터 -->
+        <div class="support-col support-col--center">
+          <div class="support-top">
+            <h2 class="support-title">고객센터</h2>
+          </div>
+          <div class="cs-content">
+            <div class="cs-badge" aria-hidden="true">
+              <svg width="46" height="46" viewBox="0 0 48 48" fill="none" stroke="#ffffff" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 23V20C13 13.9 17.9 9 24 9C30.1 9 35 13.9 35 20V23" />
+                <rect x="10" y="21" width="4" height="8" rx="2" />
+                <rect x="34" y="21" width="4" height="8" rx="2" />
+                <path d="M35 29C35 31.5 32.5 33 28 33H25" />
+                <circle cx="24" cy="21" r="6" />
+                <path d="M14 40C14 35.5 18.5 33 24 33C29.5 33 34 35.5 34 40" />
+              </svg>
+            </div>
+            <div class="cs-info">
+              <p class="cs-company" data-company="name">범진건설중기</p>
+              <div class="cs-tel-row">
+                <span class="cs-tel-label">TEL :</span>
+                <div class="cs-tel-list">
+                  <a href="tel:01054132459" class="cs-tel" data-company-tel-primary-link
+                    data-company="telPrimary">010-5413-2459</a>
+                  <a href="tel:01049962459" class="cs-tel" data-company-tel-secondary-link
+                    data-company="telSecondary">010-4996-2459</a>
+                </div>
+              </div>
+              <p class="cs-meta">E-MAIL : <a href="mailto:ssz000007@naver.com" data-company-email-link
+                  data-company="email">ssz000007@naver.com</a></p>
+              <p class="cs-meta">운영시간 : <span data-company="hours">24시간</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Corporate Footer ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand" data-company="name">범진건설중기</div>
+      <div class="footer-details">
+        <p>
+          <span>상호명 : <strong data-company="name">범진건설중기</strong></span>
+          <span class="footer-sep">|</span>
+          <span>대표자 : <span data-company="ceo">성미자</span></span>
+          <span class="footer-sep">|</span>
+          <span>TEL : <a href="tel:01054132459" data-company-tel-primary-link
+              data-company="telPrimary">010-5413-2459</a> / <a href="tel:01049962459" data-company-tel-secondary-link
+              data-company="telSecondary">010-4996-2459</a></span>
+          <span class="footer-sep">|</span>
+          <span>E-MAIL : <a href="mailto:ssz000007@naver.com" data-company-email-link
+              data-company="email">ssz000007@naver.com</a></span>
+        </p>
+        <p>
+          <span>소재지 : <span data-company="hqAddress">서울특별시 동대문구 천호대로 247, 207호</span></span>
+          <span class="footer-sep">|</span>
+          <span>현장 사무실 : <span data-company="siteAddress">경기도 포천시 군내면 유교로 128</span></span>
+        </p>
+        <p class="footer-copy">Copyright &copy; <span id="currentYear">2026</span> <span
+            data-company="name">범진건설중기</span>. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= Modal: Gallery Lightbox ================= -->
+  <div class="modal-overlay modal-overlay--dark" id="lightboxModal" role="dialog" aria-modal="true"
+    aria-labelledby="lightboxCaption" hidden>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" data-close-modal aria-label="닫기">&times;</button>
+      <button type="button" class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="이전 사진">&#8249;</button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightboxImg" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="다음 사진">&#8250;</button>
+    </div>
+  </div>
+
+  <!-- ================= Modal: Inquiry Form ================= -->
+  <div class="modal-overlay" id="inquiryModal" role="dialog" aria-modal="true" aria-labelledby="inquiryModalTitle"
+    hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="닫기">&times;</button>
+      <span class="modal-eyebrow">INQUIRY</span>
+      <h3 class="modal-title" id="inquiryModalTitle">사용문의 · 견적상담</h3>
+      <p class="modal-subtext">내용을 남겨주시면 성실하고 투명하게 상담해 드리겠습니다. 빠른 상담은 <strong
+          data-company="telPrimary">010-5413-2459</strong> / <strong data-company="telSecondary">010-4996-2459</strong>로
+        전화 주세요.</p>
+      <form class="inquiry-form" id="inquiryForm">
+        <div class="form-row">
+          <label for="inqName">성함 / 업체명 *</label>
+          <input type="text" id="inqName" name="name" required placeholder="예: 홍길동 / (주)OO건설" />
+        </div>
+        <div class="form-row">
+          <label for="inqPhone">연락처 *</label>
+          <input type="tel" id="inqPhone" name="phone" required placeholder="예: 010-1234-5678" />
+        </div>
+        <div class="form-row">
+          <label for="inqType">작업 분야 선택</label>
+          <select id="inqType" name="type">
+            <option value="토공사·관로작업">토공사 (토목공사 · 부지조성 · 관로작업)</option>
+            <option value="조경공사">조경공사 (나무심기 · 조경석쌓기 등)</option>
+            <option value="보강토공사">보강토공사 (콘크리트 블록 쌓기 · 옹벽)</option>
+            <option value="철거공사">철거공사 (건물해체 및 바닥정리)</option>
+            <option value="건설기계임대">건설기계임대 (미니 전 기종 · 02 · 06 · 08 · 10 · 덤프 운용 및 배차)</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="inqMsg">문의 내용 *</label>
+          <textarea id="inqMsg" name="message" rows="4" required
+            placeholder="포천시 및 인근 현장 위치, 희망 일정, 작업 내용을 적어주시면 정확하게 안내해 드립니다."></textarea>
+        </div>
+        <div class="form-feedback" id="inquiryFeedback" role="status" aria-live="polite" hidden></div>
+        <div class="modal-footer">
+          <button type="submit" class="btn-primary">문의 접수하기</button>
+          <button type="button" class="btn-secondary" data-close-modal>취소</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/main.js?v=20261204"></script>
+</body>
+
+</html>
