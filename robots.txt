@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://joohyun0359.github.io/sitemap.xml
+Sitemap: https://xn--z69ay6az1ysne4zlv4a.com/sitemap.xml
